@@ -142,7 +142,8 @@ Material's existing theme, or colour, files.
 
 Material will look for `material-skin/actions.json` within your LMS's `prefs`
 folder. If found, then Material will add the actions listed in the `system`
-section to the main menu, actions in `allplayers` to all players, or you may
+section to the main menu, actions in `server-dialog` to the menu on the server
+settings dialog, actions in `allplayers` to all players, or you may
 create a section matching a specific player's MAC address. This file has the
 following format:
 
@@ -157,11 +158,17 @@ following format:
     {
       "title":"A page to launch in a new window/tab",
       "weblink":"http://some/site"
-    }
+    },
     {
       "title":"A command to run on the LMS server",
       "command":"ls /tmp/ &",
       "prompt":"Do this command?"
+    }
+  ],
+  "server-dialog":[
+    {
+      "title":"A command to run on the LMS server",
+      "command":"echo \"Player MAC:$ID Player Name:$NAME\""
     }
   ],
   "allplayers":[
