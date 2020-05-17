@@ -167,8 +167,8 @@ following format:
   ],
   "server-dialog":[
     {
-      "title":"A command to run on the LMS server",
-      "command":"echo \"Player MAC:$ID Player Name:$NAME\""
+      "title":"Say Hello",
+      "script":"window.alert('Hello')"
     }
   ],
   "allplayers":[
@@ -185,7 +185,8 @@ following format:
 
 `iframe` URLs are loaded within Material (as happens for server settings, etc),
 and `weblink` URLs are loaded in a new window (or tab). `command` is a command
-to run on the LMS server.
+to run on the LMS server. `script` should contain valid javascript and will run
+in the user's browser.
 
 `"locked":true` will hide the action until the password entered in Material's
 settings page matches that set in the Material Skin server settings.
