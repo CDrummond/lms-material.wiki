@@ -153,7 +153,8 @@ following format:
     {
       "title":"A page to embed in Material",
       "iframe":"http://address/to/embed",
-      "locked":true
+      "locked":true,
+      "icon":"link"
     },
     {
       "title":"A page to launch in a new window/tab",
@@ -190,6 +191,9 @@ in the user's browser.
 
 `"locked":true` will hide the action until the password entered in Material's
 settings page matches that set in the Material Skin server settings.
+
+`icon` can be set to the name of an icon from the Material icon font. See [https://material.io/resources/icons/?style=baseline](https://material.io/resources/icons/?style=baseline) for a
+list of icons that can be used.
 
 Set `"prompt"` to a query string to confirm with the user whether to perform the
 action or not.
