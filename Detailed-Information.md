@@ -169,7 +169,8 @@ following format:
   "server-dialog":[
     {
       "title":"Say Hello",
-      "script":"window.alert('Hello')"
+      "script":"window.alert('Hello')",
+      "svg":"hello"
     }
   ],
   "allplayers":[
@@ -194,6 +195,12 @@ settings page matches that set in the Material Skin server settings.
 
 `icon` can be set to the name of an icon from the Material icon font. See [https://material.io/resources/icons/?style=baseline](https://material.io/resources/icons/?style=baseline) for a
 list of icons that can be used.
+
+If `icon` is not set, then `svg` maybe used to specify an SVG image instead. This
+should be the SVG filename **without** path or extension. Either a Material shipped
+SVG can be used, or an SVG file installed into `material-skin/images/` within
+your LMS's `prefs` folder. Material will recolour any `#000` fill on stroke in
+the SVG with Material's text colour.
 
 Set `"prompt"` to a query string to confirm with the user whether to perform the
 action or not.
