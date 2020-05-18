@@ -188,7 +188,9 @@ following format:
 `iframe` URLs are loaded within Material (as happens for server settings, etc),
 and `weblink` URLs are loaded in a new window (or tab). `command` is a command
 to run on the LMS server. `script` should contain valid javascript and will run
-in the user's browser.
+in the user's browser. NOTE: No validation takes place, and commands are invoked
+as is. Use, if LMS is on Linux, `&` to run a command in the background - otherwise
+you could stall LMS.
 
 `"locked":true` will hide the action until the password entered in Material's
 settings page matches that set in the Material Skin server settings.
@@ -199,20 +201,18 @@ list of icons that can be used.
 If `icon` is not set, then `svg` maybe used to specify an SVG image instead. This
 should be the SVG filename **without** path or extension. Either a Material shipped
 SVG can be used, or an SVG file installed into `material-skin/images/` within
-your LMS's `prefs` folder. Material will recolour any `#000` fill on stroke in
+your LMS's `prefs` folder. Material will recolour any `#000` fill or stroke in
 the SVG with Material's text colour.
 
-Set `"prompt"` to a query string to confirm with the user whether to perform the
+Set `prompt` to a query string to confirm with the user whether to perform the
 action or not.
 
 `$ID` will be replaced by the player's ID (its MAC address), and `$NAME` will
-be replaced by the player's name. NOTE: No validation takes place, and commands
-are invoked as is. Use `&` to run a command in the background - otherwise you
-could stall LMS.
+be replaced by the player's name.
 
 If you have multiple players, then player actions will be accessible from the
-'Manage players' dialog, otherwise they will be listed at the bottom of the
-'Player settings' dialog.
+'Manage players' dialog. Player actions will be listed in the menu accessible
+from the `Player settings` dialog toolbar.
 
 ### Native applications
 
