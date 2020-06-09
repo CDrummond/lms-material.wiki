@@ -173,7 +173,10 @@ following format:
       "title":"A page to embed in Material",
       "iframe":"http://address/to/embed",
       "locked":true,
-      "icon":"link"
+      "icon":"link",
+      "toolbar":{
+        "title":"Title \u2022 $NAME"
+      }
     },
     {
       "title":"A page to launch in a new window/tab",
@@ -225,6 +228,9 @@ the SVG with Material's text colour.
 
 Set `prompt` to a query string to confirm with the user whether to perform the
 action or not.
+
+`toolbar:title` may be used to specify the title shown in Material's toolbar when
+using an embedded iframe.
 
 `$ID` will be replaced by the player's ID (its MAC address), and `$NAME` will
 be replaced by the player's name.
