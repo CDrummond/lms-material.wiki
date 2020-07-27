@@ -203,6 +203,10 @@ following format:
   ]
   "ab:cd:de:01:02:03":[
     ...
+  ],
+  "track":"[
+    "title":"Show album details",
+    "weblink":"http://some/site/$ALBUMID"
   ]
 }
 ```
@@ -235,9 +239,16 @@ using an embedded iframe.
 `$ID` will be replaced by the player's ID (its MAC address), and `$NAME` will
 be replaced by the player's name.
 
+`$ARTISTID`, `$ARTISTNAME`, `$ALBUMID`, `$ALBUMNAME`, `$TRACKID`, and `$TRACKNAME`
+will be replaced with the relevant track details. This is **only** for actions in
+the `track` section.
+
 If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
 from the `Player settings` dialog toolbar.
+
+Actions within the `track` section will be added to the context-menu of the
+now-playing cover.
 
 ### Native applications
 
