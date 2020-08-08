@@ -162,9 +162,9 @@ Material's existing theme, or colour, files.
 Material will look for `material-skin/actions.json` within your LMS's `prefs`
 folder. If found, then Material will add the actions listed in the `system`
 section to the main menu, actions in `server-dialog` to the menu on the server
-settings dialog, actions in `allplayers` to all players, or you may
-create a section matching a specific player's MAC address. This file has the
-following format:
+settings dialog, actions in `allplayers` to all players, actions in `track` to
+the now-playing context menu, or you may create a section matching a specific
+player's MAC address. This file has the following format:
 
 ```
 {
@@ -246,9 +246,6 @@ the `track` section.
 If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
 from the `Player settings` dialog toolbar.
-
-Actions within the `track` section will be added to the context-menu of the
-now-playing cover.
 
 ### Native applications
 
