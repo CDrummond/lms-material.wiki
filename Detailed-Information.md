@@ -247,6 +247,13 @@ If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
 from the `Player settings` dialog toolbar.
 
+### Custom javascript
+
+Material, as of v1.9.0, can also load a user-created Javascript file. To use this,
+place your javascript in:
+
+* `prefs/material-skin/custom.js`
+
 ### Native applications
 
 Material can send status updates, and current toolbar colors, and active player id,
