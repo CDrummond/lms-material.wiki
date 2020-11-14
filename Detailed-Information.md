@@ -204,9 +204,11 @@ player's MAC address. This file has the following format:
   "ab:cd:de:01:02:03":[
     ...
   ],
-  "track":"[
-    "title":"Show album details",
-    "weblink":"http://some/site/$ALBUMID"
+  "track":[
+    {
+      "title":"Show album details",
+      "weblink":"http://some/site/$ALBUMID"
+    }
   ]
 }
 ```
