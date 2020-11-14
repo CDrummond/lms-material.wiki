@@ -208,6 +208,11 @@ player's MAC address. This file has the following format:
     {
       "title":"Show album details",
       "weblink":"http://some/site/$ALBUMID"
+    },
+    {
+      "title":"Copy file location",
+      "script":"lmsCommand('$ID', ['status', '-', '1', 'tags:u']).then(({data}) => {copyTextToClipboard(decodeURI(data.result.playlist_loop[0].url));});",
+      "icon":"file_copy"
     }
   ]
 }
