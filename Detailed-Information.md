@@ -199,6 +199,11 @@ player's MAC address. This file has the following format:
     {
       "title":"A command to run on the LMS server",
       "command":"echo \"Player MAC:$ID Player Name:$NAME\""
+    },
+    {
+      "title":"A command only shown if browser URL hostname is 127.0.0.1 or localhost",
+      "command":"blah_blah",
+      "localonly":"true"
     }
   ]
   "ab:cd:de:01:02:03":[
