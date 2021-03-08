@@ -9,3 +9,5 @@ To get Material to use one the icons from the [Material Icons Font](https://mate
 To get Material to use one of its bundled SVG icons, you should name an icon using: `<any string>_MLT_svg_<name of Material SVG icon>.png` - e.g. `live_feeds_MLT_svg_artist.png` will cause Material to use its `artist.svg` icon.
 
 If you want to bundle an SVG icon with your plugin, and have Material use this instead of your PNG file, the PNG file should be named `<any string>_svg.png` e.g. `PluginNameLogo_svg.png` will cause Material to use `PluginNameLogo.svg` from within the plugin itself. If using this method,  **all** `fill` and `stroke` colours should be set to `#000` - when the Material Perl code reads the file, it will replace all `#000` strings with the desired colour.
+
+NOTE: If you change the name of your plugin's icon (e.g. `MyPlugin.png` to `MyPlugin_svg.png`) then please ensure you also update your plugin's `install.xml` file to reference this new name.
