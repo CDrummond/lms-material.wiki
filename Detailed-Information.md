@@ -259,8 +259,9 @@ using an embedded iframe.
 be replaced by the player's name.
 
 `$ARTISTID`, `$ARTISTNAME`, `$ALBUMID`, `$ALBUMNAME`, `$TRACKID`, `$TRACKNAME`,
-`$GENREID`, `$GENRENAME`, `$COMPOSER`, and `$YEAR` will be replaced with the
-relevant track details. This is **only** for actions in the `track` section.
+`$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, and `$YEAR` will
+be replaced with the relevant track details. This is **only** for actions in
+the `track` section.
 
 If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
