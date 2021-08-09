@@ -316,3 +316,15 @@ then the black bar at the bottom can over-write part of Material's navigation
 bar. To work around this pass `ios` in the URL query. e.g.
 
 * `http://<yourserver>:9000/material/?ios`
+
+### Custom icon and window title
+
+By default Material use 'Logitech Media Server' as its window title, and has its
+own icon. These can be overridden (as of 2.6.1) by specifying alternatives in
+Material's server-side preference file - `prefs/plugin/material-skin.prefs` - e.g.
+
+```
+windowTitle: 'Alternative Title'
+icon: '/path/to/standard/icon.png'
+iosIcon: '/path/to/ios/specific/icon.png'
+```
