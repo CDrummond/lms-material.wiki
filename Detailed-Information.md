@@ -258,6 +258,8 @@ using an embedded iframe.
 `$ID` will be replaced by the player's ID (its MAC address), and `$NAME` will
 be replaced by the player's name.
 
+`$HOST` will be replaced with the hostname from the page's URL (i.e. `window.location.hostname`)
+
 `$ARTISTID`, `$ARTISTNAME`, `$ALBUMID`, `$ALBUMNAME`, `$TRACKID`, `$TRACKNAME`,
 `$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, and `$YEAR` will
 be replaced with the relevant track details. This is **only** for actions in
