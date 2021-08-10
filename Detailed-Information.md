@@ -325,6 +325,7 @@ Material's server-side preference file - `prefs/plugin/material-skin.prefs` - e.
 
 ```
 windowTitle: 'Alternative Title'
+shortTitle: 'ST'
 icon: '/path/to/standard/icon.png'
 iosIcon: '/path/to/ios/specific/icon.png'
 ```
