@@ -53,7 +53,7 @@ may specify the initial page in the URL query. Valid values are; `browse`,
 
 * `http://<yourserver>:9000/material/?page=now-playing`
 
-### Player Icons
+# Player Icons
 
 Material will show icons for players in its menu, 'Manager players' dialog, and the
 'Information' dialog. To do this it maps from the player's model and type to a
@@ -72,7 +72,7 @@ SqueezeLite (e.g. `squeezelite -M SqueezeLiteBT`). The following names can be us
 9. `SqueezeLiteWin` Windows logo
 10. `SqueezeLiteMac` Apple logo
 
-### Actions
+# Actions
 
 You can specify a set of 'actions' to be triggered when the page is loaded. This
 is achieved by passing the `action` query parameter one or more times. This uses
@@ -95,7 +95,7 @@ will open the player settings dialog, and scroll the 'Alarms' section into view.
 player. Therefore, to be truly useful the `player=` query parameter should also
 be used. e.g. `http://<yourserver>:9000/material/?layout=mobile&player=Bedroom&action=dlg.open/playersettings,-,alarms`
 
-### Hidding elements
+# Hidding elements
 
 You can specify a set of elements that can be hidden. This is achieved by
 passing the `hide` query parameter and specifying a comma-separated list of
@@ -109,7 +109,7 @@ elements) may be specified. e.g.
 This query parameter is only intended to be used by applications wishing to
 embed Material such as [the Material Skin android app.](https://github.com/CDrummond/lms-material-app)
 
-### Debugging
+# Debugging
 
 Material uses LMS's JSONRPC and Cometd interfaces to send commands and receive
 updates. To see (some) of the messages Material sends, and the messages
@@ -121,7 +121,7 @@ received, start Material as follows:
 libcometd
 * `http://<yourserver>:9000/material/?debug=json,cometd,libcometed` for all
 
-### Cache
+# Cache
 
 Material caches artist and album lists, to speed up subsequent listings. This
 cache should automatically be recreated when LMS's music DB is rescanned. To
@@ -129,7 +129,7 @@ manulaly clear this cache, start Material as follows:
 
 * `http://<yourserver>:9000/material/?clearcache`
 
-### Customisation
+# Customisation
 
 If you wish to modify the look or layout of Material, you can do so by placing
 CSS files within a `material-skin/css/` sub-folder of your LMS's `prefs` folder.
@@ -144,7 +144,7 @@ allowing per-device CSS changes. e.g.
 * `http://<yourserver>:9000/material/?css=my-phone` will use
 `prefs/material-skin/css/my-phone.css` as the custom CSS file.
 
-### Themes & colours
+## Themes & colours
 
 To install custom themes, place CSS files within a `material-skin/themes/dark/`
 or `material-skin/themes/light/` sub-folder of your LMS's `prefs` folder. For
@@ -157,7 +157,7 @@ This will add an `New Theme` entry to Material's theme selector, and add pink
 to the colour choice. The format of these filse should be based upon one of
 Material's existing theme, or colour, files.
 
-### Custom menu entries
+## Custom menu entries and actions
 
 Material will look for `material-skin/actions.json` within your LMS's `prefs`
 folder. If found, then Material will add the actions listed in the `system`
@@ -226,6 +226,12 @@ player's MAC address. This file has the following format:
       "script":"lmsCommand('$ID', ['status', '-', '1', 'tags:u']).then(({data}) => {copyTextToClipboard(decodeURI(data.result.playlist_loop[0].url));});",
       "icon":"file_copy"
     }
+  ],
+  "notifications":[
+    {
+      "id":"xxx",
+      "script":"bus.$emit('showMessage', 'Hello')"
+    }
   ]
 }
 ```
@@ -269,14 +275,31 @@ If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
 from the `Player settings` dialog toolbar.
 
-### Custom javascript
+The `notifictions` section is for actions invoked from notifications and is
+described later on. These actions have an `id` parameter instead of `title` as
+they are linked via `id` and no `title` is ever shown.
+
+## Custom javascript
 
 Material, as of v1.9.0, can also load a user-created Javascript file. To use this,
 place your javascript in:
 
 * `prefs/material-skin/custom.js`
 
-### Native applications
+## Custom icon and window title
+
+By default Material use 'Logitech Media Server' as its window title, and has its
+own icon. These can be overridden (as of 2.6.1) by specifying alternatives in
+Material's server-side preference file - `prefs/plugin/material-skin.prefs` - e.g.
+
+```
+windowTitle: 'Alternative Title'
+shortTitle: 'ST'
+icon: '/path/to/standard/icon.png'
+iosIcon: '/path/to/ios/specific/icon.png'
+```
+
+# Native applications
 
 Material can send status updates, and current toolbar colors, and active player id,
 to native Android (and iOS?) applications. To enable this in material, pass the
@@ -311,23 +334,34 @@ public class MainActivity extends AppCompatActivity {
 }
 ```
 
-### iOS fullscreen without home buttom
+# Notifications
 
-If using Material as a webapp on an iOS device that has no home-screen button,
-then the black bar at the bottom can over-write part of Material's navigation
-bar. To work around this pass `ios` in the URL query. e.g.
-
-* `http://<yourserver>:9000/material/?ios`
-
-### Custom icon and window title
-
-By default Material use 'Logitech Media Server' as its window title, and has its
-own icon. These can be overridden (as of 2.6.1) by specifying alternatives in
-Material's server-side preference file - `prefs/plugin/material-skin.prefs` - e.g.
+As of v2.6.2 Material can send notifications from the LMS side to the web-app.
+Notifications are invoked by sending JSONRPC messages to LMS. For example, this can
+be accomplished with `curl` as follows:
 
 ```
-windowTitle: 'Alternative Title'
-shortTitle: 'ST'
-icon: '/path/to/standard/icon.png'
-iosIcon: '/path/to/ios/specific/icon.png'
+curl 'http://localhost:9000/jsonrpc.js' --data-raw '{"id":0,"method":"slim.request","params":["",["material-skin", "send-notif", "type:alert", "msg:The message"]]}'
+```
+
+* The `type` parameter accepts 3 values; `type:info` shows a brief message,
+`type:error` shows a brief error (red background) message, and `type:alert` shows the
+message within a dialog.
+* The message body itself is sent with the `msg` parameter.
+
+`type:alert` messages are 'remembered' by the LMS side. When a new instance of the
+web-app is started, or the page refreshed, the web-app will query LMS for the last
+notification and will show this again. To clear this you need to send a `type:alert`
+message with `msg:-` as the message parameter.
+
+## Invoking an action from `actions.json`
+
+The message part of a notification can be HTML code, and within this you may insert
+links that when clicked will invoke an action from `actions.json`. For example, the
+following would show "Click me" in a dialog box, and when "Click me" is clicked the
+action within the `notifications` section of `actions.json` that has `"id":"xxx"`
+will be invoked.
+
+```
+curl 'http://localhost:9000/jsonrpc.js' --data-raw '{"id":0,"method":"slim.request","params":["",["material-skin", "send-notif", "type:alert", "msg:<a href=\"msk:xxx\">Click me</a>"]]}'
 ```
