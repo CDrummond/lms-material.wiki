@@ -192,7 +192,7 @@ player's MAC address. This file has the following format:
   "settings":[
     {
       "title":"A settings page",
-      "weblink":"http://some/site"
+      "weblink":"http://some/site?lang=$LANG"
     },
   ],
   "server-dialog":[
@@ -266,6 +266,8 @@ be replaced by the player's name.
 
 `$HOST` will be replaced with the hostname from the page's URL (i.e. `window.location.hostname`)
 
+`$LANG` will be replaced with LMS's language setting.
+
 `$ARTISTID`, `$ARTISTNAME`, `$ALBUMID`, `$ALBUMNAME`, `$TRACKID`, `$TRACKNAME`,
 `$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, and `$YEAR` will
 be replaced with the relevant track details. This is **only** for actions in
@@ -275,7 +277,7 @@ If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
 from the `Player settings` dialog toolbar.
 
-The `notifictions` section is for actions invoked from notifications and is
+The `notifications` section is for actions invoked from notifications and is
 described later on. These actions have an `id` parameter instead of `title` as
 they are linked via `id` and no `title` is ever shown.
 
