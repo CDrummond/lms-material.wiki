@@ -161,11 +161,13 @@ Material's existing theme, or colour, files.
 
 Material will look for `material-skin/actions.json` within your LMS's `prefs`
 folder. If found, then Material will add the actions listed in the `system`
-section to the main menu, actions in `settings` to the 'Settings' sub-menu of
-the main menu, actions in `server-dialog` to the menu on the server
-settings dialog, actions in `allplayers` to all players, actions in `track` to
-the now-playing context menu, or you may create a section matching a specific
-player's MAC address. This file has the following format:
+section to the main menu, `settings` to the 'Settings' sub-menu of the main menu,
+`server-dialog` to the menu on the server settings dialog, `allplayers` to all
+players, `artist` to menu shown via `(..)` button when listing an artist's albums,
+`album` to menu shown via `(..)` button when listing an albums's tracks, likewise
+`year` and `genres`, `track` to the now-playing context menu, or you may create a
+section matching a specific player's MAC address. This file has the following
+format:
 
 ```
 {
@@ -216,6 +218,26 @@ player's MAC address. This file has the following format:
   "ab:cd:de:01:02:03":[
     ...
   ],
+  "artist":[
+    {
+      "title":"Dynamic playlists",
+      "lmsbrowse":{
+        "command":["dynamicplaylist", "mixjive"],
+        "params":["artist_id:$ARTISTID"]
+      },
+      "svg":"dice-list"
+    }
+  ],
+  "album":[
+    {
+      "title":"Dynamic playlists",
+      "lmsbrowse":{
+        "command":["dynamicplaylist", "mixjive"],
+        "params":["artist_id:$ALBUMID"]
+      },
+      "svg":"dice-list"
+    }
+  ],
   "track":[
     {
       "title":"Show album details",
@@ -238,10 +260,14 @@ player's MAC address. This file has the following format:
 
 `iframe` URLs are loaded within Material (as happens for server settings, etc),
 and `weblink` URLs are loaded in a new window (or tab). `command` is a command
-to run on the LMS server. `script` should contain valid javascript and will run
-in the user's browser. NOTE: No validation takes place, and commands are invoked
-as is. Use, if LMS is on Linux, `&` to run a command in the background - otherwise
-you could stall LMS.
+to run on the LMS server. NOTE: No validation takes place, and commands are invoked
+as is. If LMS is on Linux then use `&` to run a command in the background - otherwise
+you could stall LMS. `script` should contain valid javascript and will run
+in the user's browser. `lmscommand` should be an JSONRPC command. Likewise, `lmsbrowse`
+should be a JSONRPC command which will produce a list of items. `lmsbrowse` has
+`command` and `params` parts; LMS list commands have a start position and count
+argument. `lmsbrowse` will build the full JSONRCP command as follows: 
+[`lmsbrowse.command`, 0, 25000, `lmsbrowse.params`]
 
 `"locked":true` will hide the action until the password entered in Material's
 settings page matches that set in the Material Skin server settings.
