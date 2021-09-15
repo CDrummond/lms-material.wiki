@@ -333,8 +333,7 @@ To hide an LMS setting section you need to know the ID of an element within the
 section. Material will then traverse its parents until the `settingSection` is
 found - and then this is removed from the DOM. IDs are specified in Material's
 server-side preference file - `prefs/plugin/material-skin.prefs` - as a comma
-separated list (no spaces) - e.g. the following would hide the media dirs
-section:
+separated list - e.g. the following would hide the media dirs section:
 
 ```
 hideSettings: 'mediadirs1'
