@@ -384,15 +384,20 @@ be accomplished with `curl` as follows:
 curl 'http://localhost:9000/jsonrpc.js' --data-raw '{"id":0,"method":"slim.request","params":["",["material-skin", "send-notif", "type:alert", "msg:The message"]]}'
 ```
 
-* The `type` parameter accepts 3 values; `type:info` shows a brief message,
-`type:error` shows a brief error (red background) message, and `type:alert` shows the
-message within a dialog.
+* The `type` parameter accepts 4 values; `type:info` shows a brief message,
+`type:error` shows a brief error (red background) message, `type:alert` shows the
+message within a dialog, `type:update` shows an update available icon next to main
+menu button and info in the 'Information' dialog
 * The message body itself is sent with the `msg` parameter.
+* `cancelable:1` can be passed with `type:alert` to allow user to cancel these
+by closing the dialog
+* `title:string` needs to be passed with `type:update` to provide the title text
+shown in the 'Information' dialog
 
-`type:alert` messages are 'remembered' by the LMS side. When a new instance of the
-web-app is started, or the page refreshed, the web-app will query LMS for the last
-notification and will show this again. To clear this you need to send a `type:alert`
-message with `msg:-` as the message parameter.
+`type:alert` and `type:update `messages are 'remembered' by the LMS side. When a new
+instance of the web-app is started, or the page refreshed, the web-app will query LMS
+for the last notification and will show this again. To clear this you need to send a
+`type:alert`, or `type:update`, message with `msg:-` as the message parameter.
 
 ## Invoking an action from `actions.json`
 
