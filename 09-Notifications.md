@@ -26,6 +26,9 @@ shown in the 'Information' dialog, and to `type:notif` messages where it is used
 as the list entry title.
 * `id:string` needs to be passed with `type:notif` to uniquely identify a notification,
 as there can be multiple of these.
+* `client:id` (e.g. `client:01:02:03:04:05:06`) may be passed with `type:error`
+or `type:info` to restrict the display to Material instances that currently have
+the specified player as the active player.
 
 `type:alert`, `type:update`, and `type:notif` messages are 'remembered' by the
 LMS side. When a new instance of the web-app is started, or the page refreshed,
