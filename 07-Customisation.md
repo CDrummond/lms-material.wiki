@@ -97,12 +97,9 @@ format:
   ],
   "album":[
     {
-      "title":"Dynamic playlists",
-      "lmsbrowse":{
-        "command":["dynamicplaylist", "mixjive"],
-        "params":["artist_id:$ALBUMID"]
-      },
-      "svg":"dice-list"
+      "title":"Play album",
+      "lmscommand":["playlistcontrol", "cmd:load", "album_id:$ALBUMID"],
+      "icon":"play"
     }
   ],
   "track":[
@@ -125,15 +122,17 @@ format:
 }
 ```
 
-`iframe` URLs are loaded within Material (as happens for server settings, etc),
-and `weblink` URLs are loaded in a new window (or tab). `command` is a command
-to run on the LMS server. NOTE: No validation takes place, and commands are invoked
-as is. If LMS is on Linux then use `&` to run a command in the background - otherwise
-you could stall LMS. `script` should contain valid javascript and will run
-in the user's browser. `lmscommand` should be an JSONRPC command. Likewise, `lmsbrowse`
-should be a JSONRPC command which will produce a list of items. `lmsbrowse` has
-`command` and `params` parts; LMS list commands have a start position and count
-argument. `lmsbrowse` will build the full JSONRCP command as follows: 
+Actions can be trigger one of the following:
+* `iframe` URLs are loaded within Material (as happens for server settings, etc),
+and `weblink` URLs are loaded in a new window (or tab).
+* `command` is a command to run on the LMS server. NOTE: No validation takes place, and
+commands are invoked as is. If LMS is on Linux then use `&` to run a command in the
+background - otherwise you could stall LMS. 
+* `script` should contain valid javascript and will run in the user's browser.
+* `lmscommand` should be a JSONRPC command.
+* Likewise, `lmsbrowse` should be a JSONRPC command which will produce a list of items.
+`lmsbrowse` has `command` and `params` parts; LMS list commands have a start position
+and count argument. `lmsbrowse` will build the full JSONRCP command as follows: 
 [`lmsbrowse.command`, 0, 25000, `lmsbrowse.params`]
 
 `"locked":true` will hide the action until the password entered in Material's
