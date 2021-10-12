@@ -21,20 +21,29 @@ colours, place CSS files within `material-skin/colors/` sub-folder. e.g.
 * `prefs/material-skin/colors/pink.css`
 
 This will add an `New Theme` entry to Material's theme selector, and add pink
-to the colour choice. The format of these filse should be based upon one of
+to the colour choice. The format of these files should be based upon one of
 Material's existing theme, or colour, files.
 
 ## Custom menu entries and actions
 
 Material will look for `material-skin/actions.json` within your LMS's `prefs`
-folder. If found, then Material will add the actions listed in the `system`
-section to the main menu, `settings` to the 'Settings' sub-menu of the main menu,
-`server-dialog` to the menu on the server settings dialog, `allplayers` to all
-players, `artist` to menu shown via `(..)` button when listing an artist's albums,
-`album` to menu shown via `(..)` button when listing an albums's tracks, likewise
-`year` and `genres`, `track` to the now-playing context menu, or you may create a
-section matching a specific player's MAC address. This file has the following
-format:
+folder. If found, then Material will add the actions from this onto various
+context menus. This JSON file lists various "sections", and each of these can
+have a list of actions. The sections are:
+
+* `system` will add actions to the top level of the main menu (accessed via the three-dotted icon top right)
+* `settings` will add actions to the 'Settings' sub-menu of the main menu.
+* `server-dialog` will add actions to the menu on the server settings dialog.
+* `<player MAC address>` will add actions to player settings dialog, and player menu in
+the 'Manager players' dialog, for the specified player.
+* `allplayers` will add actions as per `<player MAC address>` but for all players.
+* `artist`, `album`, `genre`, `year`, `playlist`, and `playlist-track` will add
+actions to the context menu of the relevant item type when browsing.
+* `track` will add actions to the now-playing context menu and the context menu
+of tracks when browsing.
+* `queue-track` will add actions to the context menu of queue tracks.
+
+This file has the following format:
 
 ```
 {
@@ -113,6 +122,13 @@ format:
       "icon":"file_copy"
     }
   ],
+  "queue-track":[
+    {
+      "title":"Show image",
+      "script":"bus.$emit('dlg.open', 'gallery', $IMAGE);",
+      "icon":"photo"
+     }
+  ],
   "notifications":[
     {
       "id":"xxx",
@@ -161,9 +177,8 @@ be replaced by the player's name.
 `$LANG` will be replaced with LMS's language setting.
 
 `$ARTISTID`, `$ARTISTNAME`, `$ALBUMID`, `$ALBUMNAME`, `$TRACKID`, `$TRACKNAME`,
-`$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, and `$YEAR` will
-be replaced with the relevant track details. This is **only** for actions in
-the `track` section.
+`$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, `$YEAR`, and `$IMAGE`
+will be replaced with the relevant track details.
 
 If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
