@@ -1,4 +1,4 @@
-Material can send status updates, and current toolbar colors, and active player id,
+Material can send status updates, current toolbar colors, and active player id,
 to native Android (and iOS?) applications. To enable this in material, pass the
 `nativeStatus`, `nativeColors`, and `nativePlayer` query parameters, e.g.:
 
