@@ -125,7 +125,7 @@ This file has the following format:
   "queue-track":[
     {
       "title":"Show image",
-      "script":"bus.$emit('dlg.open', 'gallery', $IMAGE);",
+      "script":"bus.$emit('dlg.open', 'gallery', [$IMAGE], 0);",
       "icon":"photo"
      }
   ],
