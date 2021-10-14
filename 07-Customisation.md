@@ -37,10 +37,9 @@ have a list of actions. The sections are:
 * `<player MAC address>` will add actions to player settings dialog, and player menu in
 the 'Manager players' dialog, for the specified player.
 * `allplayers` will add actions as per `<player MAC address>` but for all players.
-* `artist`, `album`, `genre`, `year`, `playlist`, and `playlist-track` will add
+* `artist`, `album`, `album-track`, `genre`, `year`, `playlist`, and `playlist-track` will add
 actions to the context menu of the relevant item type when browsing.
-* `track` will add actions to the now-playing context menu and the context menu
-of tracks when browsing.
+* `track` will add actions to the now-playing context menu.
 * `queue-track` will add actions to the context menu of queue tracks.
 
 This file has the following format:
