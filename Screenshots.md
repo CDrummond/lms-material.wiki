@@ -3,4 +3,4 @@
 ![Queue](https://github.com/CDrummond/lms-material/blob/master/screenshots/queue.png)
 ![Browse Artists](https://github.com/CDrummond/lms-material/blob/master/screenshots/browse-artists.png)
 ![Desktop](https://github.com/CDrummond/lms-material/blob/master/screenshots/desktop.png)
-![Biography](https://github.com/CDrummond/lms-material/blob/master/screenshots/info-bio.png)
+![Biography](https://github.com/CDrummond/lms-material/blob/master/screenshots/mai.png)
