@@ -37,6 +37,8 @@ have a list of actions. The sections are:
 * `<player MAC address>` will add actions to player settings dialog, and player menu in
 the 'Manager players' dialog, for the specified player.
 * `allplayers` will add actions as per `<player MAC address>` but for all players.
+* `players` will add actions to the main player selection menu. To restrict an action to specific players
+list player IDs in a `"players"` array (see example below).
 * `artist`, `album`, `album-track`, `genre`, `year`, `playlist`, and `playlist-track` will add
 actions to the context menu of the relevant item type when browsing.
 * `track` will add actions to the now-playing context menu.
@@ -89,7 +91,18 @@ This file has the following format:
       "command":"blah_blah",
       "localonly":"true"
     }
-  ]
+  ],
+  "players":[
+    {
+      "title":"A command to run on the LMS server",
+      "command":"echo \"Player MAC:$ID Player Name:$NAME\""
+    },
+    {
+      "title":"A command to run on the LMS server, but only for certain players",
+      "command":"blah_blah",
+      "players":["01:02:03:04:05:06", "aa:bb:cc:dd:ee:ff"]
+    }
+  ],
   "ab:cd:de:01:02:03":[
     ...
   ],
