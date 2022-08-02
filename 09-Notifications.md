@@ -29,6 +29,8 @@ as there can be multiple of these.
 * `client:id` (e.g. `client:01:02:03:04:05:06`) may be passed with `type:error`
 or `type:info` to restrict the display to Material instances that currently have
 the specified player as the active player.
+* `timeout:seconds` may be passed with `type:error` or `type:info` to control how
+long these are shown for.
 
 `type:alert`, `type:update`, and `type:notif` messages are 'remembered' by the
 LMS side. When a new instance of the web-app is started, or the page refreshed,
