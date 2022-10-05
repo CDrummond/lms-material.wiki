@@ -18,3 +18,17 @@ will open the player settings dialog, and scroll the 'Alarms' section into view.
 `-` is used to tell the player settings dialog to act on the currently active
 player. Therefore, to be truly useful the `player=` query parameter should also
 be used. e.g. `http://<yourserver>:9000/material/?layout=mobile&player=Bedroom&action=dlg.open/playersettings,-,alarms`
+
+Some dialog names:
+
+* `advancedsearch` - Advanced search
+* `dstm` - "Don't Stop the Music" dialog
+* `manage` - "Manage players" dialog
+* `movequeue` - Move/copy/switch the current play queue
+* `notifications` - Current notificatications
+* `playersettings` - Player settings dialog
+* `rndmix` - Random mix dialog
+* `savequeue` - Save current play queue
+* `sleep` - Sleep settings
+* `sync` - Player synchronisation dialog
+* `uisettings` - Interface settings dialog
