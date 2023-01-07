@@ -189,8 +189,10 @@ be replaced by the player's name.
 `$LANG` will be replaced with LMS's language setting.
 
 `$ARTISTID`, `$ARTISTNAME`, `$ALBUMID`, `$ALBUMNAME`, `$TRACKID`, `$TRACKNAME`,
-`$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, `$YEAR`, and `$IMAGE`
-will be replaced with the relevant track details.
+`$TRACKNUM`, `$DISC`, `$GENREID`, `$GENRENAME`, `$COMPOSER`, `$CONDUCTOR`,
+`$BAND`, `$YEAR`, and `$IMAGE` will be replaced with the relevant track details.
+Please note that some (e.g. `$COMPOSER`, `$CONDUCTOR`, `$BAND`) will only be
+accessible from the now-playing context menu.
 
 If you have multiple players, then player actions will be accessible from the
 'Manage players' dialog. Player actions will be listed in the menu accessible
