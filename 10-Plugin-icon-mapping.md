@@ -11,3 +11,12 @@ To get Material to use one of its bundled SVG icons, you should name an icon usi
 If you want to bundle an SVG icon with your plugin, and have Material use this instead of your PNG file, the PNG file should be named `<any string>_svg.png` e.g. `PluginNameLogo_svg.png` will cause Material to use `PluginNameLogo.svg` from within the plugin itself. If using this method,  **all** `fill` and `stroke` colours should be set to `#000` - when the Material Perl code reads the file, it will replace all `#000` strings with the desired colour.
 
 NOTE: If you change the name of your plugin's icon (e.g. `MyPlugin.png` to `MyPlugin_svg.png`) then please ensure you also update your plugin's `install.xml` file to reference this new name.
+
+## Icons from 'Extras' pages
+
+If your plugin has a HTML page shown in the 'Extras' setting, then the handling is slightly different. Plugins need to make trhe following changes (for plugin specific icons):
+
+1. Change `cdimage='icon.gif'` to `cmdimage='icon.gif?svg=PluginName'` - e.g. `cmdimage='dplc_export.gif'` to  `cmdimage='dplc_export.gif?svg=DynamicPlaylistCreator'`
+2. SVG icon should have same basename as GIF (or PNG) but with an `.svg` extension, and be placed into `HTML/EN/plugins/PluginName/html/images/` - e.g. `HTML/EN/plugins/DynamicPlaylistCreator/html/images/dplc_export.svg`
+
+All other skins will ignore the `?svg=PluginName` parameter, but Material will look for this to know that it should re-map the icon. The SVG icon needs to be within `HTML/EN/plugins/PluginName/html/images/` so that Material can locate the correct icon.
