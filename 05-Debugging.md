@@ -6,4 +6,4 @@ received, start Material as follows:
 * `http://<yourserver>:9000/material/?debug=cometd` for Cometd
 * `http://<yourserver>:9000/material/?debug=libcometd` to enable debugging from
 libcometd
-* `http://<yourserver>:9000/material/?debug=json,cometd,libcometed` for all
+* `http://<yourserver>:9000/material/?debug=json,cometd,libcometd` for all
