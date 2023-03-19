@@ -1,0 +1,31 @@
+As discussed in the earlier pages, Material supports customisation via various URL query parameters. The full list of these is detailed below
+
+
+| Name | Parameter type | Description |
+|------|----------------|-------------|
+| player | String (player name or ID) | Set the player to use |
+| page | String (browse, now-playing, queue) | Set initial view to use, for mobile layout |
+| debug | Comma separated string (json, cometd, libcometd) | Enable debug logging |
+| clearcache | _none_ | Clear cache (such as artist and album lists |
+| action | String | Specify initial actions - [see section 03 Actions](03-Actions) | 
+| css | String | Specify path to CSS file on server. [Section 07 Customisation](07-Customisation) |
+| js | String | Specify path to Javascript file on server. [Section 07 Customisation](07-Customisation). |
+| nativeStatus | String (c, _none_) | Update native wrapper when status changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativeColors | String (c, _none_) | Update native wrapper when color changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativePlayer | String (c, _none_) | Update native wrapper when player changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativeUiChanges | String (c, _none_) | Update native wrapper when UI changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativeTheme | String (c, _none_) | Update native wrapper when theme changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativeCover | String (c, _none_) | Update native wrapper when cover changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativePlayerPower | String (c, _none_) | Update native wrapper when player-power changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| hide | Comma separated string (defplayer, mediaControls) | Hide certain UI elements (`defplayer` - default player controls, `mediaControls` - media/notification controls) |
+| layout | String (desktop, mobile) | Force layout |
+| appSettings | URL | Add 'Application' entry to 'Settings' section of main menu, and specify URL to call when invoked |
+| appQuit | URL | Add 'Quit' entry to main menu, and specify URL to call when invoked |
+| appLaunchPlayer  | URL | Add 'Start player' entry to main menu, and specify URL to call when invoked |
+| theme | String | Set theme |
+| single | | Only control 1 player |
+| addpad | | Add padding to bottom navigation bar in mobile layout |
+| party | | Start in 'party' mode |
+| download | | |
+| download | | |
+| download | | |
