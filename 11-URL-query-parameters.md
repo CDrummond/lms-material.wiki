@@ -1,33 +1,33 @@
-As discussed in the earlier pages, Material supports customisation via various URL query parameters. The full list of these is detailed below
+As detailed in the earlier pages, Material supports customisation via various URL query parameters. The full list of these is detailed below
 
 
 | Name | Parameter type | Description |
 |------|----------------|-------------|
-| player | String (player name or ID) | Set the player to use |
-| page | String (browse, now-playing, queue) | Set initial view to use, for mobile layout |
-| debug | Comma separated string (json, cometd, libcometd) | Enable debug logging |
-| clearcache | _none_ | Clear cache (such as artist and album lists |
-| action | String | Specify initial actions - [see section 03 Actions](03-Actions) | 
-| css | String | Specify path to CSS file on server. [Section 07 Customisation](07-Customisation) |
+| player | String (player name or ID) | Set the player to use. |
+| page | String (browse, now-playing, queue) | Set initial view to use, for mobile layout. |
+| debug | Comma separated string (json, cometd, libcometd) | Enable debug logging. |
+| clearcache | _none_ | Clear cache (such as artist and album lists. |
+| action | String | Specify initial actions. [Section 03 Actions](03-Actions). | 
+| css | String | Specify path to CSS file on server. [Section 07 Customisation](07-Customisation). |
 | js | String | Specify path to Javascript file on server. [Section 07 Customisation](07-Customisation). |
-| nativeStatus | String (c, _none_) | Update native wrapper when status changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativeColors | String (c, _none_) | Update native wrapper when color changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativePlayer | String (c, _none_) | Update native wrapper when player changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativeUiChanges | String (c, _none_) | Update native wrapper when UI changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativeTheme | String (c, _none_) | Update native wrapper when theme changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativeCover | String (c, _none_) | Update native wrapper when cover changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativePlayerPower | String (c, _none_) | Update native wrapper when player-power changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| hide | Comma separated string (defplayer, mediaControls) | Hide certain UI elements (`defplayer` - default player controls, `mediaControls` - media/notification controls) |
-| layout | String (desktop, mobile) | Force layout |
-| appSettings | URL | Add 'Application' entry to 'Settings' section of main menu, and specify URL to call when invoked |
-| appQuit | URL | Add 'Quit' entry to main menu, and specify URL to call when invoked |
-| appLaunchPlayer  | URL | Add 'Start player' entry to main menu, and specify URL to call when invoked |
-| theme | String | Set theme |
-| single | _none_ | Only control 1 player |
-| addpad | _none_ | Add padding to bottom navigation bar in mobile layout |
-| party | _none_ | Start in 'party' mode |
-| download | String (browser, native) | Configure how downloads are handled. If this value is neither `browser` nor `native` then downloads are disabled |
-| dontEmbed | Comma separated string | List of of file-types that are not to be embedded, and should invoke external handler |
-| altBtnLayout | Boolean | If `true` (or no value) is passed then force Windows OK/Cancel layout (e.g. `Cancel` button is on right) |
-| expand | `/` separated path string | Path to item to auto-expand in browse view |
-| npRatio | Float | Set width/height ratio when now-playing toggles between landscape and portrait. Default is 1.33333 |
+| nativeStatus | String (c, _none_) | Update native wrapper when status changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeColors | String (c, _none_) | Update native wrapper when color changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativePlayer | String (c, _none_) | Update native wrapper when player changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeUiChanges | String (c, _none_). | Update native wrapper when UI changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativeTheme | String (c, _none_) | Update native wrapper when theme changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeCover | String (c, _none_) | Update native wrapper when cover changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativePlayerPower | String (c, _none_) | Update native wrapper when player-power changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| hide | Comma separated string (defplayer, mediaControls) | Hide certain UI elements (`defplayer` - default player controls, `mediaControls` - media/notification controls). |
+| layout | String (desktop, mobile) | Force layout. |
+| appSettings | URL | Add 'Application' entry to 'Settings' section of main menu, and specify URL to call when invoked. |
+| appQuit | URL | Add 'Quit' entry to main menu, and specify URL to call when invoked. |
+| appLaunchPlayer  | URL | Add 'Start player' entry to main menu, and specify URL to call when invoked. |
+| theme | String | Set theme. |
+| single | _none_ | Only control 1 player. |
+| addpad | _none_ | Add padding to bottom navigation bar in mobile layout. |
+| party | _none_ | Start in 'party' mode. |
+| download | String (browser, native) | Configure how downloads are handled. If this value is neither `browser` nor `native` then downloads are disabled. |
+| dontEmbed | Comma separated string | List of of file-types that are not to be embedded, and should invoke external handler. |
+| altBtnLayout | Boolean | If `true` (or no value) is passed then force Windows OK/Cancel layout (e.g. `Cancel` button is on right). |
+| expand | `/` separated path string | Path to item to auto-expand in browse view. |
+| npRatio | Float | Set width/height ratio when now-playing toggles between landscape and portrait. Default is 1.33333. (As of version 3.2.3) |
