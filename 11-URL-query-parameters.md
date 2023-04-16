@@ -1,4 +1,4 @@
-As detailed in the earlier pages, Material supports customisation via various URL query parameters. The full list of these is detailed below
+As detailed in the earlier pages, Material supports customisation via various URL query parameters. The full list of these is detailed below:
 
 
 | Name | Parameter type | Description |
