@@ -22,7 +22,9 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | appSettings | URL | Add 'Application' entry to 'Settings' section of main menu, and specify URL to call when invoked. |
 | appQuit | URL | Add 'Quit' entry to main menu, and specify URL to call when invoked. |
 | appLaunchPlayer  | URL | Add 'Start player' entry to main menu, and specify URL to call when invoked. |
-| theme | String | Set theme. |
+| theme | String | Set theme - e.g. `?theme=linux/light/Adwaita` |
+| defaultTheme | String | Set default (i.e. initial) theme - e.g. `?defaultTheme=linux/light/Adwaita` |
+| themeColor | String | Set HTML `theme-color`, 6 digits without `#` - e.g. `?themColor=ff0000` |
 | single | _none_ | Only control 1 player. |
 | addpad | _none_ | Add padding to bottom navigation bar in mobile layout. |
 | party | _none_ | Start in 'party' mode. |
