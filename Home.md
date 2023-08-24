@@ -12,3 +12,4 @@
 - [12 Kiosk Mode](12-Kiosk-Mode)
 - [13 URL query parameters](13-URL-query-parameters)
 - [14 Extra configuration items](14-Extra-configuration-items)
+- [15 Translations](15-Translations)
