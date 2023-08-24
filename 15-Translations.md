@@ -1,4 +1,4 @@
-MaterialSkin's translation files are split across 3 different file formats.
+MaterialSkin's translation files are split across 3 different file formats; the main UI translation (JSON files), server-side (LMS specific text files), and a simple HTML file for help text.
 
 # WebApp / Javascript translations
 
