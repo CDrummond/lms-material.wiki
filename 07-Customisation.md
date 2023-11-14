@@ -24,6 +24,16 @@ This will add an `New Theme` entry to Material's theme selector, and add pink
 to the colour choice. The format of these files should be based upon one of
 Material's existing theme, or colour, files.
 
+## Backdrops
+
+To install custom backdrops, create `browse.jpg`, `nowplaying.jpg`, or `queue.jpg`
+within a `material-skin/backdrops/`sub-folder of your LMS's `prefs` folder. For
+colours, place CSS files within `material-skin/colors/` sub-folder. e.g.
+
+* `prefs/material-skin/backdrops/browse.jpg` for the browse view
+* `prefs/material-skin/backdrops/nowplaying.jpg` for the nowplaying and MAI views
+* `prefs/material-skin/backdrops/queue.jpg` for the queue view
+
 ## Custom menu entries and actions
 
 Material will look for `material-skin/actions.json` within your LMS's `prefs`
