@@ -219,17 +219,15 @@ place your javascript in:
 
 * `prefs/material-skin/custom.js`
 
-## Custom icon and window title
+## Custom window title
 
-By default Material use 'Logitech Media Server' as its window title, and has its
-own icon. These can be overridden (as of 2.6.1) by specifying alternatives in
-Material's server-side preference file - `prefs/plugin/material-skin.prefs` - e.g.
+By default Material use 'Logitech Media Server' as its window title. This can be
+overridden (as of 2.6.1) by specifying alternatives in Material's server-side
+preference file - `prefs/plugin/material-skin.prefs` - e.g.
 
 ```
 windowTitle: 'Alternative Title'
 shortTitle: 'ST'
-icon: '/path/to/standard/icon.png'
-iosIcon: '/path/to/ios/specific/icon.png'
 ```
 
 ## Hiding LMS settings sections
