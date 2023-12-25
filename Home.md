@@ -13,3 +13,4 @@
 - [13 URL query parameters](13-URL-query-parameters)
 - [14 Extra configuration items](14-Extra-configuration-items)
 - [15 Translations](15-Translations)
+- [16 Chrome 'insecure site warning'](16-Chrome-'insecure-site-warning')
