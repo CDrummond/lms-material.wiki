@@ -7,7 +7,7 @@
 - [07 Customisation](07-Customisation)
 - [08 Native applications](08-Native-applications)
 - [09 Notifications](09-Notifications)
-- [10 Plugin icon mapping](10-Plugin-icon-mapping)
+- [10 Icons](10-Icons)
 - [11 Party Mode](11-Party-Mode)
 - [12 Kiosk Mode](12-Kiosk-Mode)
 - [13 URL query parameters](13-URL-query-parameters)
