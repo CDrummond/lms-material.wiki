@@ -22,8 +22,17 @@ To access 'party' mode you can either:
 3. Set LMS's default skin to `Material Skin (Party)`
 
 
+# Example usage
+
 As suggested by d6jg on the [LMS forums](https://forums.slimdevices.com/forum/user-forums/3rd-party-software/106269-announce-material-skin?p=1549433#post1549433), you can use this mode using the following guide:
 
 1. Guests need to access your WiFi. Use [QiFi](https://qifi.org/) to generate a QR code. Unlike other web resources that do this [QiFi](https://qifi.org/) is entirely JS in your browser - i.e. you don’t send your SSID and WiFi password to some random web server.
 2. Open the URL from step 1 in Chrome. Then click the share icon (or the three dots on desktop) where there is an option to generate a QR code.
-3. Print the two QR codes out so your guests can use them! 
+3. Print the two QR codes out so your guests can use them!
+
+# Single player
+
+To restrict Material to a single player you can add `single&player=Name` or `singe&player=ID` to the Material URL. e.g.
+
+* `http://SERVER:9000/material/?party&single&player=Dining%20Room`
+* `http://SERVER:9000/materialparty/?single&player=Dining%20Room`
