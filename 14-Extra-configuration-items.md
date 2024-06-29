@@ -12,3 +12,4 @@ As detailed in the earlier pages, Material has a few server-side configuration i
 | hideForKiosk | String of a comma separated list of integer | Configure action IDs to hide in Kiosk mode. [Section 12 Kiosk Mode](12-Kiosk-Mode).| 
 | hideApps | Comma separated string | List of plugin 'tags', or 'ids', to hide - e.g. 'walkwithme' (or 'PLUGIN_WALKWITHME') for 'Music Walk With Me'. This is only used if the option to combine Apps and Radio has been enabled. |
 | hideExtras | Comma separated string | List of plugin 'ids' to hide - e.g. 'PLUGIN_CUSTOMSKIP' for 'CustomSkip'. |
+| hidePlayers | Comma separated string | List of player ids to hide. |
