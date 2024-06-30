@@ -1,3 +1,7 @@
+**NOTE**** This has been remove as of v4.0.0
+
+---
+
 As of v2.6.2 Material can send notifications from the LMS side to the web-app.
 Notifications are invoked by sending JSONRPC messages to LMS. For example, this can
 be accomplished with `curl` as follows:
