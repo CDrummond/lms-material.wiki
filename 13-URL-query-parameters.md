@@ -17,6 +17,10 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | nativeTheme | String (c, _none_) | Update native wrapper when theme changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
 | nativeCover | String (c, _none_) | Update native wrapper when cover changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
 | nativePlayerPower | String (c, _none_) | Update native wrapper when player-power changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeAccent | String (c, _none_) | Update native wrapper when accent colour changes, if using colour-from-cover. [Section 08 Native applications](08-Native-applications). |
+| nativeTitlebar | String (c, _none_) | Update native wrapper when titlebar interacted with. [Section 08 Native applications](08-Native-applications). |
+| nativeTextColor | String (c, _none_) | Update native wrapper when top text colour changes. [Section 08 Native applications](08-Native-applications). |
+| nativeConnectionStatus | String (c, _none_) | Update native wrapper when server connection state changes. [Section 08 Native applications](08-Native-applications). |
 | hide | Comma separated string (defplayer, mediaControls) | Hide certain UI elements (`defplayer` - default player controls, `mediaControls` - media/notification controls). |
 | layout | String (desktop, mobile) | Force layout. |
 | appSettings | URL | Add 'Application' entry to 'Settings' section of main menu, and specify URL to call when invoked. |
@@ -27,9 +31,14 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | themeColor | String | Set HTML `theme-color`, 6 digits without `#` - e.g. `?themColor=ff0000` |
 | single | _none_ | Only control 1 player. |
 | addpad | _none_ | Add padding to bottom navigation bar in mobile layout. |
+| topPad | Integer | Padding to add to top of view. |
+| botPad | Integer | Padding to add to bottom of view. |
+| dlgPad | Integer | Padding to add to bottom of fullscreen dialogs. |
 | party | _none_ | Start in 'party' mode. |
 | download | String (browser, native) | Configure how downloads are handled. If this value is neither `browser` nor `native` then downloads are disabled. |
 | dontEmbed | Comma separated string | List of of file-types that are not to be embedded, and should invoke external handler. |
 | altBtnLayout | Boolean | If `true` (or no value) is passed then force Windows OK/Cancel layout (e.g. `Cancel` button is on right). |
 | expand | `/` separated path string | Path to item to auto-expand in browse view. |
 | npRatio | Float | Set width/height ratio when now-playing toggles between landscape and portrait. Default is 1.33333. (As of version 3.2.3) |
+| npAutoClose | boolean | If `true` is passed then don't automatically close now-playing when no track. |
+| dontTrapBack | boolean | If `true` is passed then don't intercept browser's back button. |
