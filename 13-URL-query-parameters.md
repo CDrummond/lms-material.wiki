@@ -41,4 +41,5 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | expand | `/` separated path string | Path to item to auto-expand in browse view. |
 | npRatio | Float | Set width/height ratio when now-playing toggles between landscape and portrait. Default is 1.33333. (As of version 3.2.3) |
 | npAutoClose | boolean | If `true` is passed then don't automatically close now-playing when no track. |
-| dontTrapBack | boolean | If `true` is passed then don't intercept browser's back button. |
+| dontTrapBack | boolean | If `true` is passed then don't intercept browser's back button, this will also enable updating window/tab title on track change (as per `setTitle`, below). |
+| setTitle | boolean | If `true` window/tab title is updated on track change. This is disabled by default as trapping browser's back button messes up navigation history, leading to odd entries if window/tab title is also changed. |
