@@ -42,8 +42,7 @@ context menus. This JSON file lists various "sections", and each of these can
 have a list of actions. The sections are:
 
 * `system` will add actions to the bottom of the main menu.
-* `settings` will add actions to the 'Settings' sub-menu of the main menu. As of 5.6.0 only
-one action is supported, and this *must* also have an svg or icon.
+* `settings` will add actions to the 'Settings' sub-menu of the main menu. As of 5.6.0 these *must* also have an svg or icon.
 * `server-dialog` will add actions to the menu on the server settings dialog.
 * `<player MAC address>` will add actions to player settings dialog, and player menu in
 the 'Manager players' dialog, for the specified player.
