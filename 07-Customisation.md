@@ -41,6 +41,7 @@ folder. If found, then Material will add the actions from this onto various
 context menus. This JSON file lists various "sections", and each of these can
 have a list of actions. The sections are:
 
+* `system` will add actions to the bottom of the main menu.
 * `settings` will add actions to the 'Settings' sub-menu of the main menu. As of 5.6.0 only
 one action is supported, and this *must* also have an svg or icon.
 * `server-dialog` will add actions to the menu on the server settings dialog.
@@ -58,6 +59,26 @@ This file has the following format:
 
 ```
 {
+  "system":[
+    {
+      "title":"A page to embed in Material",
+      "iframe":"http://address/to/embed",
+      "locked":true,
+      "icon":"link",
+      "toolbar":{
+        "title":"Title \u2022 $NAME"
+      }
+    },
+    {
+      "title":"A page to launch in a new window/tab",
+      "weblink":"http://some/site"
+    },
+    {
+      "title":"A command to run on the LMS server",
+      "command":"ls /tmp/ &",
+      "prompt":"Do this command?"
+    }
+  ],
   "settings":[
     {
       "title":"A settings page",
