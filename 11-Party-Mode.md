@@ -16,10 +16,9 @@ As of version 3.0.0 this skin can be run in 'party' mode. In this mode is design
 14. Don't allow access to power
 
 
-To access 'party' mode you can either:
-1. Use the `?party` query parameter - e.g. `http://SERVER:9000/material/?party`
-2. Use `http://SERVER:9000/materialparty/` URL
-3. Set LMS's default skin to `Material Skin (Party)`
+To access 'party' mode you need to use the `?party` query parameter - e.g. 
+
+* `http://SERVER:9000/material/?party`
 
 
 # Example usage
@@ -35,4 +34,3 @@ As suggested by d6jg on the [LMS forums](https://forums.slimdevices.com/forum/us
 To restrict Material to a single player you can add `single&player=Name` or `singe&player=ID` to the Material URL. e.g.
 
 * `http://SERVER:9000/material/?party&single&player=Dining%20Room`
-* `http://SERVER:9000/materialparty/?single&player=Dining%20Room`
