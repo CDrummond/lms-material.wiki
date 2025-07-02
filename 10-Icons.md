@@ -31,3 +31,5 @@ All other skins will ignore the `?svg=PluginName` parameter, but Material will l
 ```bash
 scour -i input.svg -o output.svg
 ```
+
+Lots of SVG icons in Material style can be found at [Material Design Icons](https://pictogrammers.com/library/mdi/). These can either be used directly (after editing (with a text editor) to add `fill="#000"`) or used as inspiration and edited with (e.g.) inkscape.
