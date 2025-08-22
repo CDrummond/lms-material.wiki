@@ -3,9 +3,9 @@ Current versions of Chrome on Android open Material (when saved to home screen) 
 **Steps**
 
 1. Open chrome
-2. Go go "chrome://flags"
+2. Go to "chrome://flags"
 3. Search for "unsafely-treat-insecure-origin-as-secure"
-4. Add "http://<NAME OR IP>:9000" (e.g. http://192.168.100.2:9000)
+4. Add "http://[NAME OR IP]:9000" (e.g. http://192.168.100.2:9000)
 5. Re-launch Chrome
 6. Re-add Material to home-screen
 
