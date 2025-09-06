@@ -46,4 +46,5 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | tbarBtns | String | Titlebar buttons to show (min, max, close) - default is to show all buttons. |
 | tbarBtnsPos | String | Position of titlebar buttons - `l` for left, `r` for right (default) |
 | tbarBtnsStyle | String | Style used for titlebar buttons - `win` for Windows, `mac` for macOS, `gnome` (default) for Linux/Adwaita. |
-| tbarBtnsStyle | Comma separated string | List of player IDs to hide. |
+| hidePlayers | Comma separated string | List of player IDs to hide. |
+| ipAddresses | Comma separated string | List of IP addresses of current machine, used to hide `Start player` menu entry if local player already started. |
