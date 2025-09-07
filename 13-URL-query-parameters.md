@@ -6,7 +6,7 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | player | String (player name or ID) | Set the player to use. |
 | page | String (browse, now-playing, queue) | Set initial view to use, for mobile layout. |
 | debug | Comma separated string (json, cometd, libcometd) | Enable debug logging. |
-| clearcache | _none_ | Clear cache (such as artist and album lists. [Section 06 Cache](06-Cache). |
+| clearcache | _none_ | Clear cache (such as artist and album lists). [Section 06 Cache](06-Cache). |
 | action | String | Specify initial actions. [Section 03 Actions](03-Actions). | 
 | css | String | Specify path to CSS file on server. [Section 07 Customisation](07-Customisation). |
 | js | String | Specify path to Javascript file on server. [Section 07 Customisation](07-Customisation). |
