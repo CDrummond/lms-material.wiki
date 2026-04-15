@@ -26,7 +26,7 @@ All other skins will ignore the `?svg=PluginName` parameter, but Material will l
 
 * Size: 24px x 24px, with at least a 2px border.
 * Colours: All fills, strokes, etc. should use colour "#000". Material will read the SVG file and replace this with a white-ish colour for dark themes, and a black-ish colour for light themes.
-* Optimisations: 'scour` should be used reduce the size of SVGs (especially if saved via inkscape) - e.g.
+* Optimisations: `scour` should be used reduce the size of SVGs (especially if saved via inkscape) - e.g.
 
 ```bash
 scour -i input.svg -o output.svg
