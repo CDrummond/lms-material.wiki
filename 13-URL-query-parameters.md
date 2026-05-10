@@ -10,17 +10,19 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | action | String | Specify initial actions. [Section 03 Actions](03-Actions). | 
 | css | String | Specify path to CSS file on server. [Section 07 Customisation](07-Customisation). |
 | js | String | Specify path to Javascript file on server. [Section 07 Customisation](07-Customisation). |
-| nativeStatus | String (c, _none_) | Update native wrapper when status changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
-| nativeColors | String (c, _none_) | Update native wrapper when color changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
-| nativePlayer | String (c, _none_) | Update native wrapper when player changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
-| nativeUiChanges | String (c, _none_). | Update native wrapper when UI changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
-| nativeTheme | String (c, _none_) | Update native wrapper when theme changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
-| nativeCover | String (c, _none_) | Update native wrapper when cover changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
-| nativePlayerPower | String (c, _none_) | Update native wrapper when player-power changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
-| nativeAccent | String (c, _none_) | Update native wrapper when accent colour changes, if using colour-from-cover. [Section 08 Native applications](08-Native-applications). |
-| nativeTitlebar | String (c, _none_) | Update native wrapper when titlebar interacted with. [Section 08 Native applications](08-Native-applications). |
-| nativeTextColor | String (c, _none_) | Update native wrapper when top text colour changes. [Section 08 Native applications](08-Native-applications). |
-| nativeConnectionStatus | String (c, _none_) | Update native wrapper when server connection state changes. [Section 08 Native applications](08-Native-applications). |
+| nativeStatus | String (c, w, _none_) | Update native wrapper when status changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeColors | String (c, w, _none_) | Update native wrapper when color changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativePlayer | String (c, w, _none_) | Update native wrapper when player changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeUiChanges | String (c, w, _none_). | Update native wrapper when UI changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications) |
+| nativeTheme | String (c, w, _none_) | Update native wrapper when theme changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeCover | String (c, w, _none_) | Update native wrapper when cover changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativePlayerPower | String (c, w, _none_) | Update native wrapper when player-power changes. Pass 'c' to use console messages. [Section 08 Native applications](08-Native-applications). |
+| nativeAccent | String (c, w, _none_) | Update native wrapper when accent colour changes, if using colour-from-cover. [Section 08 Native applications](08-Native-applications). |
+| nativeTitlebar | String (c, w, _none_) | Update native wrapper when titlebar interacted with. [Section 08 Native applications](08-Native-applications). |
+| nativeTextColor | String (c, w, _none_) | Update native wrapper when top text colour changes. [Section 08 Native applications](08-Native-applications). |
+| nativeConnectionStatus | String (c, w, _none_) | Update native wrapper when server connection state changes. [Section 08 Native applications](08-Native-applications). |
+| nativeNpShareC | String (c, w, _none_) | Add 'Clipboard' action to now-playing share dialog. [Section 08 Native applications](08-Native-applications). |
+| nativeNpShareS | String (c, w, _none_) | Add 'Share' action to now-playing share dialog. [Section 08 Native applications](08-Native-applications). |
 | hide | Comma separated string (defplayer, mediaControls) | Hide certain UI elements (`defplayer` - default player controls, `mediaControls` - media/notification controls). |
 | layout | String (desktop, mobile) | Force layout. |
 | appSettings | URL | Add 'Application' entry to 'Settings' section of main menu, and specify URL to call when invoked. |
