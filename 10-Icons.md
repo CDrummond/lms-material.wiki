@@ -14,9 +14,9 @@ NOTE: If you change the name of your plugin's icon (e.g. `MyPlugin.png` to `MyPl
 
 ## Icons from 'Extras' pages
 
-If your plugin has a HTML page shown in the 'Extras' setting, then the handling is slightly different. Plugins need to make trhe following changes (for plugin specific icons):
+If your plugin has a HTML page shown in the 'Extras' setting, then the handling is slightly different. Plugins need to make the following changes (for plugin specific icons):
 
-1. Change `cdimage='icon.gif'` to `cmdimage='icon.gif?svg=PluginName'` - e.g. `cmdimage='dplc_export.gif'` to  `cmdimage='dplc_export.gif?svg=DynamicPlaylistCreator'`
+1. Change `cmdimage='icon.gif'` to `cmdimage='icon.gif?svg=PluginName'` - e.g. `cmdimage='dplc_export.gif'` to  `cmdimage='dplc_export.gif?svg=DynamicPlaylistCreator'`
 2. SVG icon should have same basename as GIF (or PNG) but with an `.svg` extension, and be placed into `HTML/EN/plugins/PluginName/html/images/` - e.g. `HTML/EN/plugins/DynamicPlaylistCreator/html/images/dplc_export.svg`
 
 All other skins will ignore the `?svg=PluginName` parameter, but Material will look for this to know that it should re-map the icon. The SVG icon needs to be within `HTML/EN/plugins/PluginName/html/images/` so that Material can locate the correct icon.
@@ -25,7 +25,7 @@ All other skins will ignore the `?svg=PluginName` parameter, but Material will l
 ## SVG Files
 
 * Size: 24px x 24px, with at least a 2px border.
-* Colours: All fills, strokes, etc. should use colour "#000". Material will read the SVG file and replace this with a white-ish colour for dark themes, and a black-ish colour for light themes.
+* Colours: All fills, strokes, etc. should use colour `#000`. Material will read the SVG file and replace this with a white-ish colour for dark themes, and a black-ish colour for light themes.
 * Optimisations: `scour` should be used reduce the size of SVGs (especially if saved via inkscape) - e.g.
 
 ```bash
