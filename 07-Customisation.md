@@ -212,6 +212,17 @@ The `notifications` section is for actions invoked from notifications and is
 described later on. These actions have an `id` parameter instead of `title` as
 they are linked via `id` and no `title` is ever shown.
 
+### Plugins
+
+As of v6.4.6 plugin's can also register custom actions. This can be achieved as
+follows:
+
+```perl
+if (exists $INC{'Plugins/MaterialSkin/Plugin.pm'}) {
+    Plugins::MaterialSkin::Plugin::registerCustomAction("album", {"title"=>"Action!", "weblink" => "http://127.0.0.1", "icon" > "link"});
+}
+```
+
 ## Custom javascript
 
 Material, as of v1.9.0, can also load a user-created Javascript file. To use this,
