@@ -1,4 +1,4 @@
-As of version 3.3.0 you can configure the skin to act in `Kiosk` mode - this disabled access to certain features and allows to fully specify the content's of Material's main menu via `actions.json`. This feature is mainly designed for OEMs, etc., that wish to provide locked down access to LMS.
+As of version 3.3.0 you can configure the skin to act in `Kiosk` mode - this disables access to certain features and allows to fully specify the content's of Material's main menu via `actions.json`. This feature is mainly designed for OEMs, etc., that wish to provide locked down access to LMS.
 
 This mode is enabled by editing `prefs/plugins/material-skin.prefs` and adding:
 
