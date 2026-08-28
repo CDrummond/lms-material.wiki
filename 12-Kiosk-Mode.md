@@ -45,3 +45,5 @@ hideForKiosk: '9, 10, 11'
 ```
 
 This config item takes a string which is a list of the above values. This 'string' is added to Material's javascript code, so it needs to be a valid string of a list of integers.
+
+**NOTE:** The numbers listed above could change between versions - for example if a feature is removed.
