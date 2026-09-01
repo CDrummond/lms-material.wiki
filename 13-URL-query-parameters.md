@@ -37,7 +37,6 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | botPad | Integer | Padding to add to bottom of view. |
 | dlgPad | Integer | Padding to add to bottom of fullscreen dialogs. |
 | party | _none_ | Start in 'party' mode. |
-| download | String (browser, native) | Configure how downloads are handled. If this value is neither `browser` nor `native` then downloads are disabled. |
 | dontEmbed | Comma separated string | List of of file-types that are not to be embedded, and should invoke external handler. |
 | altBtnLayout | Boolean | If `true` (or no value) is passed then force Windows OK/Cancel layout (e.g. `Cancel` button is on right). |
 | expand | `/` separated path string | Path to item to auto-expand in browse view. |
