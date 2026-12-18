@@ -39,7 +39,6 @@ As detailed in the earlier pages, Material supports customisation via various UR
 | party | _none_ | Start in 'party' mode. |
 | dontEmbed | Comma separated string | List of of file-types that are not to be embedded, and should invoke external handler. |
 | altBtnLayout | Boolean | If `true` (or no value) is passed then force Windows OK/Cancel layout (e.g. `Cancel` button is on right). |
-| expand | `/` separated path string | Path to item to auto-expand in browse view. |
 | npRatio | Float | Set width/height ratio when now-playing toggles between landscape and portrait. Default is 1.33333. (As of version 3.2.3) |
 | npAutoClose | boolean | If `true` is passed then don't automatically close now-playing when no track. |
 | dontTrapBack | boolean | If `true` is passed then don't intercept browser's back button, this will also enable updating window/tab title on track change (as per `setTitle`, below). |
